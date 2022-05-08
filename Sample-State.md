@@ -1,4 +1,5 @@
-```{
+```
+{
   entities: {
     products: {
       1: {
