@@ -1,38 +1,47 @@
 ```{
   entities: {
-    chirps: {
+    products: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        name: 'Echo Dot'
+        price: 49.99
+        body: "Alexa says hi",
+        category: 'Electronics'
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        name: 'Tide Pods',
+        price: 19.99
+        body: "washy washy",
+        category: household
       },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
-      }
     },
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",       
+        username: "mr_user",
+        email: "email@gmail.com"
       },
       25: {
         id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        username: "sir_uses_a_lot",
+        email: "email@aol.com"
       }
     },
-    likes: {
+    reviews: {
         1: {
-           id: 1, 
+           id: 1,
            userId: 2,
-           chirpId: 1
+           productId: 1
+           rating: 3
+           body: 'It was awesome!'
+        }
+    }
+    cartItems: {
+        1: {
+           id: 1,
+           userId: 2,
+           productId: 1
         }
     }
   },
@@ -42,7 +51,6 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
   },
   session: { currentUserId: 25 }
 }```
