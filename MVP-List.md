@@ -1,6 +1,7 @@
 RainForest, an Amazon clone, is a digital show where users can view items, add items to their cart, and leave reviews about items.
 
 ## 1) Hosting on Heroku (5/13/2022 .5 days)
+  - Website will be available on Heroku
 
 ## 2) User Auth (5/14/2022, 2 days)
   - User should be able to sign up and sign in
@@ -23,3 +24,4 @@ RainForest, an Amazon clone, is a digital show where users can view items, add i
   - Can use either the search bar are category links to produce item lists
    
 ## 7) Production README (5/25/2022 0.5 days)
+  - Technical information about the website will be available
