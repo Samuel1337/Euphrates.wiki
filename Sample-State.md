@@ -4,28 +4,28 @@
     products: {
       1: {
         id: 1,
-        name: 'Echo Dot'
-        price: 49.99
-        body: "Alexa says hi",
-        category: 'Electronics'
+        name: 'Dog Toy'
+        price: 29.99
+        body: "Your dog will love it",
+        category: 'Pets'
       },
       2: {
         id: 2,
-        name: 'Tide Pods',
-        price: 19.99
-        body: "washy washy",
-        category: household
+        name: 'LED Lamp',
+        price: 49.99
+        body: "An update from a normal lamp",
+        category: 'Household'
       },
     },
     users: {
       11: {
         id: 11,
-        username: "mr_user",
+        username: "taylor",
         email: "email@gmail.com"
       },
       25: {
         id: 25,
-        username: "sir_uses_a_lot",
+        username: "swift",
         email: "email@aol.com"
       }
     },
@@ -35,7 +35,7 @@
            userId: 2,
            productId: 1
            rating: 3
-           body: 'It was awesome!'
+           body: 'I love this product!'
         }
     }
     cartItems: {
