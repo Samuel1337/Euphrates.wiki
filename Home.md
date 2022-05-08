@@ -5,5 +5,5 @@ Welcome to the AmazonClone wiki!
 ## Amazon Clone Design Documents
 
 + [MVP List](MVP-List)
-+ [Database Schema]()
-+ [Sample State]()
++ [Database Schema](Database-Schema)
++ [Sample State](Sample-State)
