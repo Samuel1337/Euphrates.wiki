@@ -54,6 +54,7 @@
 | `id`          | integer   | not null, primary key, indexed, unique |
 | `user_id`     | integer   | not null, foreign key, indexed         |
 | `product_id`  | integer   | not null, foreign key, indexed         |
+| `quantity`    | integer   | not null                               |
 
 + `belongs_to user`
 + `belongs_to product`
