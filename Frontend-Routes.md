@@ -10,9 +10,11 @@
 - `ProductsIndex`
 ### `/products/:productId`
 - `ProductsShow`
-- `ReviewsShow`
+- `ReviewsIndex`
 ### `/reviews/new`
 - `ReviewsForm`
+### `/reviews/create`
+- `Review`
 ### `/reviews/:productId/edit`
 - `ReviewsForm`
 ### `/cart`
