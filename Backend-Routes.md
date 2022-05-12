@@ -5,6 +5,9 @@ GET / StaticPagesController#root
 ### `users`
 - `GET /api/users/:id` - Return users's information
 - `POST /api/users` - Create new user
+### `sessions`
+- `POST /api/session`- Logs user in
+- `DELETE /api/session` - Logs user out
 ### `products`
 - `GET /api/products/:search_term` - Return search results
 - `GET /api/products/:id` -Return product with corresponding id
