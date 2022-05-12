@@ -18,6 +18,7 @@ GET / StaticPagesController#root
 - `DELETE /api/users/:user_id/reviews/:product_id` - Delete a review
 - `PATCH /api/users/:user_id/reviews/:product_id` - Edit a review
 ### `cart_items`
+- `GET /api/cart_items/:id` - Fetch item from cart
 - `POST /api/cart_items/:id` - Add item to cart
 - `PATCH /api/cart_items/:id` - Update cart item 
 - `DELETE /api/cart_items/:id` - Remove cart item 
