@@ -14,9 +14,9 @@ GET / StaticPagesController#root
 ### `categories`
 - `GET /api/categories/` - Return list of products categories
 ### `reviews`
-- `POST /api/user/:user_id/reviews` - Submit a review
-- `DELETE /api/user/:user_id/reviews/:product_id` - Delete a review
-- `PATCH /api/user/:user_id/reviews/:product_id` - Edit a review
+- `POST /api/users/:user_id/reviews` - Submit a review
+- `DELETE /api/users/:user_id/reviews/:product_id` - Delete a review
+- `PATCH /api/users/:user_id/reviews/:product_id` - Edit a review
 ### `cart_items`
 - `POST /api/cart_items/:id` - Add item to cart
 - `PATCH /api/cart_items/:id` - Update cart item 
