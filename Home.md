@@ -1,6 +1,6 @@
 Welcome to the AmazonClone wiki!
 
-[Amazon Clone](https://www.amazon.com/)
+[Amazon Clone]()
 
 ## Amazon Clone Design Documents
 
