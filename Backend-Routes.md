@@ -11,7 +11,7 @@ GET / StaticPagesController#root
 ### `products`
 - `GET /api/products/search/:search_term` - Return search results
 - `GET /api/products/:id` -Return product with corresponding id and its reviews
-- `GET `/api/categories/:category_id/products` - Return index of products of given category
+- `GET /api/categories/:category_id/products` - Return index of products of given category
 ### `categories`
 - `GET /api/categories/` - Return list of products categories
 ### `reviews`
