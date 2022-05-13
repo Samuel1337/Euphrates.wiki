@@ -15,6 +15,7 @@ GET / StaticPagesController#root
 ### `categories`
 - `GET /api/categories/` - Return list of products categories
 ### `reviews`
+- `GET /api/reviews` - Get list of reviews
 - `POST /api/reviews` - Submit a review
 - `DELETE /api/reviews/:id` - Delete a review
 - `PATCH /api/reviews/:id` - Edit a review
