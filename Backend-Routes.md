@@ -10,7 +10,7 @@ GET / StaticPagesController#root
 - `DELETE /api/session` - Logs user out
 ### `products`
 - `GET /api/products/:search_term` - Return search results
-- `GET /api/products/:id` -Return product with corresponding id
+- `GET /api/products/:id` -Return product with corresponding id and its reviews
 ### `categories`
 - `GET /api/categories/` - Return list of products categories
 ### `reviews`
@@ -18,7 +18,7 @@ GET / StaticPagesController#root
 - `DELETE /api/reviews/:id` - Delete a review
 - `PATCH /api/reviews/:id` - Edit a review
 ### `cart_items`
-- `GET /api/cart_items` - Fetch item from cart
+- `GET /api/cart_items` - Fetch items from cart
 - `POST /api/cart_items` - Add item to cart
 - `PATCH /api/cart_items/:id` - Update cart item 
 - `DELETE /api/cart_items/:id` - Remove cart item 
