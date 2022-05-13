@@ -3,7 +3,7 @@ GET / StaticPagesController#root
 
 ## API Endpoints
 ### `users`
-- `GET /api/users/new` - Sign Up
+- `GET /api/users/new` - Signs user up
 - `POST /api/users` - Create new user
 ### `sessions`
 - `POST /api/session`- Logs user in
