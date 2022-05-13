@@ -2,7 +2,7 @@ Welcome to the AmazonClone wiki!
 
 [Amazon Clone]()
 
-## Amazon Clone Design Documents
+## Euphrates Design Documents
 
 + [MVP List](MVP-List)
 + [Database Schema](Database-Schema)
