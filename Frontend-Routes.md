@@ -6,8 +6,8 @@
 - `SessionForm`
 ### `/signup`
 - `SessionForm`
-### `/products`
-- `ProductsIndex`
+### `/category/products`
+- `CategoryProductsIndex`
 ### `/products/:productId`
 - `ProductsShow`
 - `ReviewsIndex`
