@@ -19,6 +19,6 @@ GET / StaticPagesController#root
 - `PATCH /api/reviews/:id` - Edit a review
 ### `cart_items`
 - `GET /api/cart_items` - Fetch item from cart
-- `POST /api/cart_items - Add item to cart
+- `POST /api/cart_items` - Add item to cart
 - `PATCH /api/cart_items/:id` - Update cart item 
 - `DELETE /api/cart_items/:id` - Remove cart item 
