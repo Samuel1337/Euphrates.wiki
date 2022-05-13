@@ -3,8 +3,8 @@ GET / StaticPagesController#root
 
 ## API Endpoints
 ### `users`
-- `GET /api/users/:id` - Return users's information
-- `POST /api/users/new` - Create new user
+- `GET /api/users/new` - Sign Up
+- `POST /api/users` - Create new user
 ### `sessions`
 - `POST /api/session`- Logs user in
 - `DELETE /api/session` - Logs user out
