@@ -9,8 +9,9 @@ GET / StaticPagesController#root
 - `POST /api/session`- Logs user in
 - `DELETE /api/session` - Logs user out
 ### `products`
-- `GET /api/products/:search_term` - Return search results
+- `GET /api/products/search/:search_term` - Return search results
 - `GET /api/products/:id` -Return product with corresponding id and its reviews
+- `GET /api/:category_id/products - Return index of products of given category
 ### `categories`
 - `GET /api/categories/` - Return list of products categories
 ### `reviews`
